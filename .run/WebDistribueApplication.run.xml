@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="WebDistribueApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="tn.esprit.autoloc.webdistribue.main" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="tn.esprit.autoloc.webdistribue.WebDistribueApplication" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

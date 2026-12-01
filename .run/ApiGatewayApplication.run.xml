@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="ApiGatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
+    <module name="ApiGateway" />
+    <option name="SPRING_BOOT_MAIN_CLASS" value="tn.esprit.edukids.gateway.ApiGatewayApplication" />
+    <option name="VM_PARAMETERS" value="-Dserver.port=8084" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
