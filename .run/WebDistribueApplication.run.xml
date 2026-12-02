@@ -1,6 +1,6 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" name="WebDistribueApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
-    <module name="tn.esprit.autoloc.webdistribue.main" />
+    <module name="MS2-Quiz-Evaluations" />
     <option name="SPRING_BOOT_MAIN_CLASS" value="tn.esprit.autoloc.webdistribue.WebDistribueApplication" />
     <method v="2">
       <option name="Make" enabled="true" />

@@ -1,6 +1,6 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" name="MS2-Instance-8083" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot">
-    <module name="tn.esprit.autoloc.webdistribue.main" />
+    <module name="MS2-Quiz-Evaluations" />
     <option name="SPRING_BOOT_MAIN_CLASS" value="tn.esprit.autoloc.webdistribue.WebDistribueApplication" />
     <option name="VM_PARAMETERS" value="-Dserver.port=8083" />
     <method v="2">

@@ -40,6 +40,8 @@ Le projet repose sur six microservices :
 ```text
 EduKids-AI/
 ├── Backend/
+│   ├── ApiGateway/
+│   ├── Eureka/
 │   ├── MS1-Cours-Ressources/
 │   ├── MS2-Quiz-Evaluations/
 │   ├── MS3-Marketplace/
@@ -52,6 +54,11 @@ EduKids-AI/
 │   └── Presentation/
 └── README.md
 ```
+
+
+## Construire le backend avec Maven
+
+Depuis la racine du dépôt : `mvn -f Backend/pom.xml -DskipTests package`. Chaque service peut aussi être lancé avec `mvn spring-boot:run` depuis son dossier.
 
 ## 🎯 Objectif
 

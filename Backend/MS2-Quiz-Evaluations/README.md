@@ -2,8 +2,10 @@
 
 ## Lancer
 1. Démarrer MySQL (XAMPP/WAMP). La base `ms2_quiz_db` est créée automatiquement.
-2. `./gradlew bootRun` (ou Run sur `WebDistribueApplication` dans IntelliJ, après "Reload Gradle Project").
+2. Depuis le dossier `Backend/Ms2Quiz`, exécuter `mvn spring-boot:run` (ou lancer `WebDistribueApplication` dans IntelliJ après l'import Maven).
 3. Swagger : http://localhost:8082/swagger-ui.html
+
+Depuis la racine du dépôt, `mvn -f Backend/pom.xml -DskipTests package` construit les trois services backend.
 
 Un quiz de démo **publié** est créé au premier lancement : *Français — Grammaire (4ème primaire)*
 (4 questions, 5 pts chacune). Désactivable avec `app.seed.enabled=false`.
