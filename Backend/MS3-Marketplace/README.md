@@ -6,7 +6,9 @@ Achat / vente de livres scolaires d'occasion entre parents (niveau primaire).
 1. Démarrer MySQL (XAMPP/WAMP) sur `localhost:3306`, utilisateur `root` sans mot de passe
    (sinon modifier `src/main/resources/application.properties`). La base `marketplace_db` est créée automatiquement.
 2. `./gradlew bootRun` (Windows : `gradlew.bat bootRun`) ou lancer `Marketplace1Application` depuis IntelliJ.
-3. Swagger : **http://localhost:8083/swagger-ui.html**
+3. Démarrer d'abord le **serveur Eureka** (`localhost:8761`), sinon le service tourne quand même mais
+   affiche des erreurs d'enregistrement.
+4. Swagger : **http://localhost:8083/swagger-ui.html**
 
 Au premier démarrage, 6 catégories + 1 livre + 1 annonce de démo sont insérés
 (désactiver avec `marketplace.seed-data=false`).
@@ -52,3 +54,7 @@ config/      Swagger, CORS, données de démo
 4. `PATCH /api/reservations/1/finaliser` → l'annonce passe `VENDUE`.
 
 Niveaux : `PREMIERE_ANNEE` … `SIXIEME_ANNEE` · États : `NEUF, TRES_BON, BON, ACCEPTABLE`.
+
+## Eureka & Actuator
+- Le service s'enregistre sous le nom `MARKETPLACE1` dans Eureka (`http://localhost:8761`).
+- Actuator : `http://localhost:8083/actuator/health` · `/actuator/info` · `/actuator/metrics`
